@@ -572,41 +572,12 @@ elif page == "explain":
 
     st.divider()
 
-    st.subheader("Explicacao individual")
-
-    st.markdown(
-        "Exemplo de um cliente do conjunto "
-        "de treinamento, com probabilidade "
-        "estimada de churn de 80,17%."
-    )
-
-    waterfall_path = (
-        figures_dir / "shap_waterfall_readable.png"
-    )
-
-    if waterfall_path.exists():
-        st.image(
-            str(waterfall_path),
-            caption="Contribuicoes SHAP individuais",
-            use_container_width=True,
-        )
-    else:
-        st.warning("Grafico waterfall nao encontrado.")
-
-    st.info(
-        "As explicacoes SHAP apresentam os valores "
-        "originais das variaveis numericas. "
-        "As contribuicoes sao expressas em log-odds "
-        "e nao representam relacoes causais."
-    )
-
-
     # ====================================
     # INFERENCIA INTERATIVA
     # ====================================
 
     st.divider()
-    st.subheader("Explorar clientes de exemplo")
+    st.subheader("Explicação individual — perfis sintéticos")
 
 
     st.caption(
