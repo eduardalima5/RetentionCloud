@@ -1,7 +1,13 @@
 
+
 # RetentionCloud
 
 ### Análise de Churn Bancário com Machine Learning e Simulação Financeira
+
+🌐 **[Acessar Dashboard Interativo](https://retentioncloud-ds.streamlit.app)**
+
+📁 **[Código-fonte no GitHub](https://github.com/eduardalima5/RetentionCloud)**
+
 
 O **RetentionCloud** é um projeto de Ciência de Dados que utiliza Machine Learning para analisar o risco de cancelamento de clientes bancários e simular estratégias de retenção financeiramente viáveis.
 
@@ -123,7 +129,11 @@ Com os artefatos de dados e o modelo treinado disponíveis localmente, inicie o 
 .\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
 
-**Observação:** o dataset processado, as previsões individuais e o modelo serializado ainda não são distribuídos pelo repositório. Portanto, a execução completa do dashboard requer esses artefatos, além da instalação das dependências.
+
+**Demonstração:** o repositório inclui o modelo LightGBM treinado, probabilidades de validação com identificadores fictícios e perfis sintéticos para a explicabilidade.
+
+A aplicação pode ser executada sem baixar o dataset original. Para reproduzir o treinamento e os experimentos completos, é necessário obter a base BankChurners e gerar os dados processados.
+
 
 ## Qualidade do projeto
 
