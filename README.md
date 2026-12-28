@@ -74,28 +74,30 @@ O aplicativo foi desenvolvido com Streamlit e possui três páginas:
 
 ![Explicabilidade global com SHAP](reports/figures/shap_beeswarm_readable.png)
 
+
 ## Estrutura do projeto
 
+```text
 RetentionCloud/
-├── app/
-│   └── streamlit_app.py       # Dashboard interativo
+├── app/                    # Dashboard Streamlit
 ├── data/
-│   ├── raw/                   # Dados originais
-│   ├── interim/               # Dados tratados
-│   └── processed/             # Features e divisões dos dados
-├── models/                    # Modelo treinado e metadados
+│   ├── raw/                # Dados originais
+│   ├── interim/            # Dados tratados
+│   └── processed/          # Features e divisões
+├── models/                 # Metadados e modelo local
 ├── reports/
-│   └── figures/               # Métricas, análises e gráficos
-├── sql/                       # Limpeza e engenharia de features
+│   └── figures/            # Métricas e gráficos
+├── sql/                    # Limpeza e engenharia de features
 ├── src/retentioncloud/
-│   ├── business/              # Simulação e decisões financeiras
-│   ├── data/                  # Pipeline e validação dos dados
-│   ├── explain/               # Explicabilidade com SHAP
-│   └── modeling/              # Treinamento e avaliação dos modelos
-├── tests/                     # Testes automatizados
-├── .github/workflows/         # Integração contínua (CI)
-├── pyproject.toml             # Dependências e configuração
+│   ├── business/           # Simulação financeira
+│   ├── data/               # Pipeline de dados
+│   ├── explain/            # Explicabilidade SHAP
+│   └── modeling/           # Treinamento e avaliação
+├── tests/                  # Testes automatizados
+├── .github/workflows/      # Integração contínua
+├── pyproject.toml          # Dependências
 └── README.md
+```
 
 
 ## Como executar
