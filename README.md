@@ -36,6 +36,23 @@ O LightGBM apresentou os seguintes resultados no conjunto de teste, composto por
 | ROC-AUC | **0,9903** |
 | Brier Score | 0,0262 |
 
+
+### Robustez e limitações do modelo
+
+Foram realizados experimentos de ablação para investigar
+a influência das variáveis no desempenho preditivo.
+
+![Resultados da análise de ablação](reports/figures/ablation_ap.png)
+
+A remoção das variáveis de atividade recente reduziu
+a Average Precision de **0,9672 para 0,4495**.
+
+Esse resultado evidencia a forte dependência do modelo
+em relação às informações comportamentais e reforça
+a necessidade de validação temporal antes de qualquer
+aplicação preditiva real.
+
+
 ## Análise financeira: da previsão à decisão
 
 Um modelo pode identificar clientes com maior risco de churn, mas isso não significa que todos devam receber uma ação de retenção. Cada contato possui um custo e a equipe dispõe de uma capacidade limitada.
