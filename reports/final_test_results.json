@@ -1,0 +1,26 @@
+{
+  "model_version": "1.0.0",
+  "evaluation_type": "retrospective_holdout",
+  "test_rows": 2026,
+  "metrics": {
+    "average_precision": 0.956349904939768,
+    "roc_auc": 0.9902536969203636,
+    "brier": 0.026209117153191047,
+    "log_loss": 0.09245505492875812
+  },
+  "campaign": {
+    "contacts": 300,
+    "historical_churn": 281,
+    "precision_at_k": 0.9366666666666666,
+    "recall_at_k": 0.8646153846153846,
+    "expected_churn": 266.3886458024338,
+    "cost": 9000.0,
+    "expected_net": 14974.97812221904,
+    "expected_roi_pct": 166.38864580243379
+  },
+  "limitations": [
+    "Temporal feature availability not verified.",
+    "Financial assumptions are hypothetical.",
+    "No measured causal retention uplift."
+  ]
+}

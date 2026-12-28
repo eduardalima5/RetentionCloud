@@ -1,0 +1,32 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "retentioncloud"
+version = "0.1.0"
+description = "Analise retrospectiva de churn com ML, explicabilidade e simulacao financeira."
+requires-python = ">=3.12"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "duckdb",
+    "scikit-learn",
+    "lightgbm",
+    "shap",
+    "matplotlib",
+    "altair",
+    "streamlit",
+    "joblib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["retentioncloud*"]

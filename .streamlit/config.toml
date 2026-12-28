@@ -1,0 +1,19 @@
+[theme]
+
+# Identidade visual RetentionCloud
+base = "dark"
+
+# Cor principal de selecao e interacao
+primaryColor = "#0D9488"
+
+# Fundo principal
+backgroundColor = "#0B1220"
+
+# Fundo de componentes e barra lateral
+secondaryBackgroundColor = "#111C2E"
+
+# Cor principal dos textos
+textColor = "#F1F5F9"
+
+# Tipografia
+font = "sans-serif"

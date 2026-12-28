@@ -1,0 +1,8 @@
+scenario,break_even_probability,contacts,expected_net,expected_roi_pct
+Base,0.3333,300,9557.5,106.19
+Custo de contato maior,0.5556,201,4410.06,43.88
+Custo de contato menor,0.2222,300,12557.5,209.29
+Eficacia menor,1.0,0,0.0,
+Eficacia maior,0.2,300,21929.17,243.66
+Margem menor,0.6667,154,1308.22,28.32
+Margem maior,0.2222,300,18836.25,209.29

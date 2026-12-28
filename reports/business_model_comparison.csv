@@ -1,0 +1,3 @@
+model,contacts,historical_churn,expected_churn,expected_retained,cost,expected_net,expected_roi_pct
+Logistic Regression,300,209,206.19,30.93,9000.0,9557.5,106.19
+LightGBM,300,284,270.57,40.59,9000.0,15351.0,170.57
