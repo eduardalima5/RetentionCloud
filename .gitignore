@@ -25,6 +25,7 @@ data/processed/*
 !data/processed/.gitkeep
 models/*.joblib
 models/*.pkl
+!models/lightgbm_full_v1.joblib
 reports/validation_scores.csv
 reports/validation_model_scores.csv
 reports/validation_calibration_scores.csv

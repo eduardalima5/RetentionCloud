@@ -380,13 +380,16 @@ elif page == "simulator":
     )
 
 
+    
     @st.cache_data
     def load_validation_scores():
         path = (
-            REPORTS_DIR / "validation_model_scores.csv"
+            BASE_DIR / "app" / "assets"
+            / "validation_scores_demo.csv"
         )
 
         return pd.read_csv(path)
+
 
 
     scores = load_validation_scores()
@@ -605,10 +608,13 @@ elif page == "explain":
     st.divider()
     st.subheader("Explorar clientes de exemplo")
 
+
     st.caption(
-        "Selecione um cliente do conjunto de treinamento "
-        "para consultar o risco estimado pelo modelo salvo."
+        "Selecione um perfil ficticio para explorar "
+        "as previsoes do modelo. Estes exemplos "
+        "nao representam clientes reais."
     )
+    
 
     @st.cache_resource
     def load_demo_model():
@@ -616,20 +622,16 @@ elif page == "explain":
             BASE_DIR / "models" / "lightgbm_full_v1.joblib"
         )
 
+   
     @st.cache_data
     def load_demo_customers():
         path = (
-            BASE_DIR / "data" / "processed"
-            / "splits" / "train.parquet"
+            BASE_DIR / "app" / "assets"
+            / "demo_customers_synthetic.csv"
         )
 
-        train_data = duckdb.read_parquet(str(path)).df()
+        return pd.read_csv(path)
 
-        # Amostra fixa para demonstracao
-        return train_data.sample(
-            n=min(100, len(train_data)),
-            random_state=42
-        ).copy()
 
     demo_model = load_demo_model()
     demo_customers = load_demo_customers()
@@ -938,10 +940,12 @@ elif page == "explain":
     )
 
     st.caption(
-    "Exemplos retirados do treinamento. "
-    "Modelo congelado, sem novo treinamento. "
-    "Demonstracao retrospectiva."
+        "Exemplos sinteticos para demonstracao. "
+        "Modelo congelado, sem novo treinamento. "
+        "As probabilidades nao sao previsoes "
+        "prospectivas validadas."
 )
+
 
 
 
